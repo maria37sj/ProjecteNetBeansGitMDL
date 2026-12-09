@@ -14,8 +14,7 @@ public class ProjecteNetBeansGitMDL {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("Hola! Esta es mi primera prueba de cambio.");
-        System.out.println("Esta prueba es desde la rama developDonoso");
+        System.out.println("Cambio en la rama developDonoso");
     }
     
 }
